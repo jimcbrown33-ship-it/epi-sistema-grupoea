@@ -1,0 +1,3 @@
+git remote add origin git@github.com:jimcbrown33-ship-it/epi-sistema-grupoea.git
+git branch -M main
+git push -u origin main
